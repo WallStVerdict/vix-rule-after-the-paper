@@ -1,0 +1,12 @@
+Our code is MIT-licensed (see LICENSE). Third-party material, not covered by it:
+
+- VIX: Cboe Volatility Index (VIX), Cboe Exchange, Inc., via FRED (series VIXCLS), Federal Reserve Bank of St. Louis.
+- S&P 500 index (series SP500) via FRED; S&P Dow Jones Indices LLC. 3-month T-bill (DTB3) via FRED, Board of Governors of the Federal Reserve System.
+- Ken French data: Kenneth R. French Data Library, Copyright Eugene F. Fama and Kenneth R. French,
+  https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html (built from CRSP).
+  None of the data is included in this repo. `make reproduce` downloads it into data/.
+- The VIX Stretches rules are quoted from Larry Connors and Cesar Alvarez, Short Term Trading Strategies That Work
+  (TradingMarkets, 2008). No text or code from the book is included beyond the four rules.
+- Concretum Research's rules are not public and are not in this repo; strategies.vix_burst is our own guess from their public summary.
+- fonts/Inter-*.ttf: SIL Open Font License 1.1, see fonts/OFL-Inter.txt.
+- Python dependencies (installed, not included): numpy, pandas, scipy (BSD), matplotlib (PSF-style). No GPL or AGPL code is used.

@@ -1,0 +1,46 @@
+PART A  VIX Stretches (Connors & Alvarez 2008), fixed rules, N = 1
+period                         fill/cost             CAGR  Sharpe   maxDD  in mkt trades    win  mean xs     t
+before the book (1990-2008)    market, buy & hold    7.3%    0.27    -51%
+                               close/none            6.7%    0.61     -8%      7%    100    78%    0.49%   4.1
+                               close/s3              6.1%    0.49     -8%      7%    100    75%    0.44%   3.7
+                               close/harsh           4.4%    0.12     -9%      7%    100    72%    0.29%   2.4
+                               next_close/s3         5.9%    0.49     -7%      7%    100    64%    0.41%   2.8
+                               random timing: rule 0.49% a trade vs random 0.06% (95th pct 0.36%), p = 0.013
+after the book (2009-2026)     market, buy & hold   14.6%    0.76    -34%
+                               close/none            3.6%    0.29    -32%      9%    130    80%    0.33%   1.4
+                               close/s3              2.9%    0.21    -33%      9%    130    78%    0.28%   1.2
+                               close/harsh           0.6%   -0.04    -37%      9%    130    75%    0.13%   0.6
+                               next_close/s3         1.8%    0.08    -32%      9%    130    64%    0.13%   0.6
+                               random timing: rule 0.33% a trade vs random 0.18% (95th pct 0.44%), p = 0.183
+last 10 years                  market, buy & hold   14.5%    0.69    -34%
+                               close/none            3.5%    0.14    -32%     10%     79    78%    0.16%   0.5
+                               close/s3              2.6%    0.06    -33%     10%     79    77%    0.11%   0.3
+                               close/harsh           0.2%   -0.17    -36%     10%     79    73%   -0.04%  -0.1
+                               next_close/s3         1.3%   -0.07    -32%     10%     79    62%   -0.06%  -0.2
+                               random timing: rule 0.16% a trade vs random 0.17% (95th pct 0.51%), p = 0.513
+Concretum's window (2007-Jun 2026) market, buy & hold   11.2%    0.55    -55%
+                               close/none            3.4%    0.25    -32%      9%    133    78%    0.30%   1.3
+                               close/s3              2.7%    0.17    -33%      9%    133    76%    0.25%   1.1
+                               close/harsh           0.6%   -0.07    -37%      9%    133    73%    0.10%   0.4
+                               next_close/s3         2.1%    0.11    -32%      9%    133    65%    0.16%   0.8
+                               random timing: rule 0.30% a trade vs random 0.13% (95th pct 0.44%), p = 0.182
+after Concretum's article      market, buy & hold   -0.9%   -0.25     -6%
+                               close/none           14.9%    3.23      0%      6%      4   100%    1.04%   3.8
+                               close/s3             13.8%    3.02     -0%      6%      4   100%    0.99%   3.6
+                               close/harsh          10.4%    2.25     -0%      6%      4   100%    0.84%   3.1
+                               next_close/s3       -12.5%   -2.16     -6%      6%      4     0%   -1.61%  -1.6
+                               random timing: rule 1.04% a trade vs random 0.02% (95th pct 0.81%), p = 0.018
+cost sweep, after the book: 0 bps 3.6%, 2 bps 3.3%, 5 bps 2.9%, 10 bps 2.1%, 15 bps 1.4%, 20 bps 0.6%, 30 bps -0.8%, 40 bps -2.3%
+PART A VERDICT (pre-set rule): PARTLY
+
+PART B  reconstruction of Concretum's public description, 162 settings, 5 bps a side (10 bps a round trip)
+pick (best design Sharpe): VIX 10% over its 10-day avg, up to 1 unit, exit up_close, 2x
+  design        2007-01-03..2018-12-31  CAGR 10.1% Sharpe 0.53 maxDD -36% in mkt 13% trades 226 | market CAGR 7.4% Sharpe 0.42
+  test          2019-01-02..2026-06-25  CAGR 9.1% Sharpe 0.39 maxDD -34% in mkt 12% trades 133 | market CAGR 17.2% Sharpe 0.75
+  claim_window  2007-01-03..2026-06-30  CAGR 9.7% Sharpe 0.47 maxDD -36% in mkt 12% trades 359 | market CAGR 11.2% Sharpe 0.55
+  post          2026-06-26..2026-11-17  CAGR 23.2% Sharpe 2.50 maxDD -1% in mkt 9% trades 7 | market CAGR -0.9% Sharpe -0.25
+  test, filled one close later: CAGR -7.7% Sharpe -0.37
+  Deflated Sharpe on design (N=162): 0.846 (luck bar 0.24 annual Sharpe)
+  settings with CAGR >= 10.8% on Jan 2007-Jun 2026: 0 of 162 (0 unlevered; 0 also in the market 10-18% of days); best unlevered 6.5%
+  pick's test Sharpe ranks 53 of 162; 100% of settings positive in test, 0% above the market
+PART B VERDICT (pre-set rule): PARTLY
