@@ -3,6 +3,7 @@
 [![We Tested the VIX Rule From a Paid Paper. Here's What Survived.](https://img.youtube.com/vi/nGYLKF1YXnY/maxresdefault.jpg)](https://www.youtube.com/watch?v=nGYLKF1YXnY)
 
 **Watch the episode:** [We Tested the VIX Rule From a Paid Paper. Here's What Survived.](https://www.youtube.com/watch?v=nGYLKF1YXnY) (6 min)
+
 **Claim tested:** "our framework generated a 10.8% CAGR net of fees, while being active on only 14% of trading days."
 Concretum Research, *A Profitable Strategy for Short-Term Traders: How to use VIX Index for Mean-Reverting SPY Opportunities*,
 Substack, 25 Jun 2026 (backtest Jan 2007 to Jun 2026). Linked from [their X post](https://x.com/ConcretumR/status/2070176072931353055) the same day.
